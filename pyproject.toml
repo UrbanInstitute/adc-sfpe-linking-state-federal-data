@@ -1,0 +1,14 @@
+[project]
+name = "adc-hud-linkage"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.0.1",
+    "phonetics>=1.0.5",
+    "psutil==7.2.1; platform_system == 'Windows'",
+    "pyap2>=0.2.14",
+    "pyarrow>=23.0.1",
+    "python-dateutil>=2.8.2",
+    "python-dotenv>=1.2.2",
+    "splink>=4.0.16",
+]
